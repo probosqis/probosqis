@@ -36,7 +36,7 @@ dependencyResolutionManagement {
       libs {
          version('kotlin', '2.1.10')
          version('rust-android-plugin', '0.9.6')
-         version('android-plugin', '8.7.0')
+         version('android-plugin', '8.13.2')
          version('android-ndk', '27.3.13750724')
          version('compose-jb', '1.7.3')
          version('compose-androidx', '1.7.7')
